@@ -97,7 +97,7 @@ def test_create_user_empty_first_name_get_error_response():
     negative_assert_no_firstname(user_body)
 
 
-# PRUEBA 10
+# PRUEBA 1
 def test_create_user_number_type_first_name_get_error_response():
     user_body = get_user_body(12)
 
